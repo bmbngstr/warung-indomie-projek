@@ -1,0 +1,190 @@
+/* =========================================
+   Warung Indomie - Responsive Stylesheet
+   Separated from style.css for Tablet & Mobile
+   ========================================= */
+
+/* Tablet Landscape & Small Desktop (<= 992px) */
+@media (max-width: 992px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 28px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-logo-card {
+        width: 210px;
+        height: 210px;
+        padding: 18px;
+    }
+
+    .hero-logo {
+        width: 165px;
+        height: 165px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .map-embed {
+        min-height: 320px;
+    }
+}
+
+/* Tablet Portrait & Large Smartphone (<= 768px) */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 18px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .brand {
+        justify-content: center;
+    }
+
+    .brand-text {
+        text-align: left;
+    }
+
+    .main-nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .hero {
+        padding: 48px 0;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .section-header h1,
+    .section-header h2 {
+        font-size: 1.75rem;
+    }
+
+    .promo-banner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Smartphone (<= 540px) */
+@media (max-width: 540px) {
+    .logo {
+        width: 48px;
+        height: 48px;
+    }
+
+    .brand-name {
+        font-size: 1.15rem;
+    }
+
+    .main-nav {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+    }
+
+    .nav-link {
+        text-align: center;
+        padding: 8px 10px;
+        font-size: 0.88rem;
+    }
+
+    .hero {
+        padding: 38px 0;
+    }
+
+    .hero h1 {
+        font-size: 1.65rem;
+    }
+
+    .hero-logo-card {
+        width: 170px;
+        height: 170px;
+        padding: 14px;
+    }
+
+    .hero-logo {
+        width: 136px;
+        height: 136px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-image {
+        height: 195px;
+    }
+
+    .price-item {
+        flex-wrap: wrap;
+        padding: 16px 18px;
+        gap: 12px;
+    }
+
+    .item-thumb {
+        width: 54px;
+        height: 54px;
+    }
+
+    .item-price {
+        margin-left: auto;
+        font-size: 0.98rem;
+    }
+
+    .contact-card {
+        padding: 22px 18px;
+    }
+
+    .map-embed {
+        min-height: 260px;
+    }
+}
